@@ -1,4 +1,4 @@
-# Bitcoin Mining ASIC – SHA-256 in Verilog
+# Bitcoin Mining ASIC
 
 Bitcoin Mining ASIC is a fully modular, pipelined implementation of the **SHA-256 hash function** in **Verilog**, designed for cryptocurrency mining, FPGA prototyping, and ASIC exploration.  
 This project demonstrates the complete Bitcoin hashing pipeline, from nonce generation to target checking.
